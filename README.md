@@ -1,11 +1,11 @@
-# 🏡 House Price Prediction
+#  House Price Prediction
 
 This project predicts house prices based on multiple features such as square footage, number of bedrooms/bathrooms, location attributes, and other property characteristics.  
 It applies machine learning algorithms to estimate housing prices with better accuracy using data preprocessing, feature scaling, and model evaluation.
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Data Preprocessing:** Handled missing values, performed feature scaling using `StandardScaler`.
 - **Exploratory Data Analysis (EDA):** Visualized relationships between key features (e.g., sqft, condition, and price).
@@ -19,7 +19,7 @@ It applies machine learning algorithms to estimate housing prices with better ac
 
 ---
 
-## 📊 Results Summary
+## Results Summary
 
 | Model                | RMSE      | MAE       | R² Score |
 |----------------------|-----------|-----------|-----------|
@@ -30,7 +30,7 @@ It applies machine learning algorithms to estimate housing prices with better ac
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
 - **Language:** Python  
 - **Libraries:** `pandas`, `numpy`, `matplotlib`, `scikit-learn`, `seaborn`
@@ -38,7 +38,7 @@ It applies machine learning algorithms to estimate housing prices with better ac
 
 ---
 
-## ⚙️ How to Run
+##  How to Run
 
 1. Clone this repository:
    ```bash
