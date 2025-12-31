@@ -3,8 +3,6 @@
 This project predicts house prices based on multiple features such as square footage, number of bedrooms/bathrooms, location attributes, and other property characteristics.  
 It applies machine learning algorithms to estimate housing prices with better accuracy using data preprocessing, feature scaling, and model evaluation.
 
----
-
 **Features**
 
 - **Data Preprocessing:** Handled missing values, performed feature scaling using `StandardScaler`.
